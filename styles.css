@@ -1,0 +1,493 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    margin: 0;
+    background-color: #FFFFFF;
+    font-family: 'Roboto Condensed', sans-serif;
+    color: #222222;
+}
+
+h1, h2, h3 {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    text-transform: uppercase;
+    color: #A3080B;
+}
+
+main {
+    width: 100%;
+}
+
+.navbar {
+    background-color: #F3DF35;
+    border: 5px solid #222222;
+    padding: 5px 10px;
+}
+
+.navbar-brand {
+    color: #A3080B;
+    font-family: 'Oswald', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    font-style: italic;
+    line-height: 0.9;
+}
+
+.navbar-brand:hover {
+    color: #790609;
+}
+
+.nav-link {
+    color: #790609;
+    font-size: 13px;
+}
+
+.nav-link:hover {
+    color: #222222;
+}
+
+.nav-link.active {
+    color: #A3080B;
+}
+
+.site-footer {
+    background-color: #F3DF35;
+    border: 5px solid #222222;
+    padding: 10px 15px;
+    color: #790609;
+}
+
+.footer-logo {
+    color: #A3080B;
+    font-family: 'Oswald', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    font-style: italic;
+    line-height: 0.9;
+    text-align: right;
+    text-decoration: none;
+}
+
+.hero-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.description-section {
+    max-width: 750px;
+    margin-top: 25px;
+    margin-bottom: 30px;
+}
+
+.description-section h1 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.description-section p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.reviews-section {
+    max-width: 750px;
+    margin-bottom: 35px;
+}
+
+.reviews-section h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.review-list {
+    background-color: #F3DF35;
+    padding: 10px;
+}
+
+.review-item {
+    background-color: #FFFFFF;
+    padding: 12px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.review-item:last-child {
+    margin-bottom: 0;
+}
+
+.review-item p {
+    color: #A3080B;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.review-item span {
+    color: #A3080B;
+    font-size: 17px;
+}
+
+.about-page .container {
+    max-width: 850px;
+}
+
+.about-owners {
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.about-owners h1 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.about-owners p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #222222;
+}
+
+.restaurant-history {
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.restaurant-history h2 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.restaurant-history p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #222222;
+}
+
+.about-page img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+}
+
+.menu-page .container {
+    max-width: 850px;
+}
+
+.menu-category {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.menu-category h1,
+.menu-category h2 {
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.menu-category-list {
+    max-width: 450px;
+    margin: 0 auto;
+    color: #222222;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.8;
+}
+
+.item-page .container {
+    max-width: 950px;
+}
+
+.item-page .menu-category {
+    margin-bottom: 45px;
+}
+
+.item-page .menu-category h1,
+.item-page .menu-category h2 {
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.menu-card {
+    background-color: #F3DF35;
+    border-radius: 8px;
+    height: 100%;
+    padding: 10px !important;
+    text-align: center;
+}
+
+.menu-card img {
+    width: 100%;
+    height: 115px;
+    object-fit: cover;
+    display: block;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.menu-card h3 {
+    color: #A3080B;
+    font-family: 'Roboto Condensed', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    font-style: normal;
+    text-transform: none;
+    margin: 0;
+    padding: 5px 2px;
+}
+
+.contact-page .container {
+    max-width: 750px;
+}
+
+.contact-information {
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+.contact-information h1 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.contact-information p {
+    color: #222222;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.live-chat {
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+.live-chat-link {
+    color: #A3080B;
+    font-size: 16px;
+    text-decoration: underline;
+}
+
+.live-chat-link:hover {
+    color: #790609;
+}
+
+.faq-section {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.faq-button {
+    background-color: #A3080B;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 0;
+    font-family: 'Roboto Condensed', sans-serif;
+    font-size: 16px;
+    padding: 6px 10px;
+}
+
+.faq-button:hover,
+.faq-button:focus {
+    background-color: #790609;
+    color: #FFFFFF;
+}
+
+.faq-section .dropdown-menu {
+    border-radius: 0;
+    border: 1px solid #A3080B;
+}
+
+.faq-section .dropdown-item {
+    color: #790609;
+    font-size: 14px;
+}
+
+.faq-section .dropdown-item:hover {
+    background-color: #F3DF35;
+}
+
+.contact-bottom-image {
+    max-width: 850px;
+    margin: 30px auto 0;
+}
+
+.contact-bottom-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.careers-page .container {
+    max-width: 850px;
+}
+
+.careers-openings {
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.careers-openings h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.job-list {
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+.job-item {
+    margin-bottom: 20px;
+}
+
+.job-item:last-child {
+    margin-bottom: 0;
+}
+
+.job-item h3 {
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.job-item p {
+    color: #222222;
+    font-size: 15px;
+    line-height: 1.4;
+    margin: 0 auto;
+}
+
+.careers-benefits {
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.careers-benefits h2 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.careers-benefits p {
+    max-width: 450px;
+    margin: 0 auto;
+    color: #222222;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.careers-team {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.careers-team h2 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.careers-team img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+@media (max-width: 767px) {
+
+    .description-section h1 {
+        font-size: 22px;
+    }
+
+    .description-section p {
+        font-size: 14px;
+    }
+
+    .review-item p {
+        font-size: 13px;
+    }
+
+    .about-owners h1,
+    .restaurant-history h2 {
+        font-size: 22px;
+    }
+
+    .about-owners p,
+    .restaurant-history p {
+        font-size: 14px;
+    }
+
+    .menu-category h1,
+    .menu-category h2 {
+        font-size: 22px;
+    }
+
+    .menu-category-list {
+        font-size: 15px;
+    }
+
+    .menu-card img {
+        height: 95px;
+    }
+
+    .menu-card h3 {
+        font-size: 13px;
+    }
+
+    .contact-information h1 {
+        font-size: 22px;
+    }
+
+    .contact-information p,
+    .live-chat-link {
+        font-size: 14px;
+    }
+
+    .careers-openings h1,
+    .careers-benefits h2 {
+        font-size: 22px;
+    }
+
+    .careers-team h2 {
+        font-size: 20px;
+    }
+
+    .job-item h3 {
+        font-size: 17px;
+    }
+
+    .job-item p,
+    .careers-benefits p {
+        font-size: 14px;
+    }
+
+    .site-footer small {
+        font-size: 10px;
+    }
+
+    .footer-logo {
+        font-size: 17px;
+    }
+
+}
